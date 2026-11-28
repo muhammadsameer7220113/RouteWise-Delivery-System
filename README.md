@@ -1,12 +1,8 @@
 <div align="center">
 
-```text
-                      ____   ___  _   _ _____ _______        _____ ____  _____
-                     |  _ \ / _ \| | | |_   _| ____\ \      / /_ _/ ___|| ____|
-                     | |_) | | | | | | | | | |  _|  \ \ /\ / / | |\___ \|  _|
-                     |  _ <| |_| | |_| | | | | |___  \ V  V /  | | ___) | |___
-                     |_| \_\\___/ \___/  |_| |_____|  \_/\_/  |___|____/|_____|
-```
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=50&duration=2000&pause=500&color=FF0000&center=true&vCenter=true&multiline=true&width=800&height=120&lines=R%20O%20U%20T%20E%20W%20I%20S%20E" alt="RouteWise" /></a>
+
+<h3>🚚 Smart Delivery & Route Optimization System</h3>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=00D1B2&center=true&vCenter=true&width=880&lines=%F0%9F%9A%9A+Smart+Delivery+%26+Route+Optimization+System;%E2%9A%A1+10+Custom+ADTs+%7C+0+STL+Containers;%F0%9F%97%BA%EF%B8%8F+Dijkstra+%2B+Prim+MST+%2B+AVL+%2B+Hash+Table+%2B+Heaps;%F0%9F%8E%93+CL2001+Data+Structures+Lab+%E2%80%94+FAST-NUCES+CFD" alt="RouteWise typing header" /></a>
 
