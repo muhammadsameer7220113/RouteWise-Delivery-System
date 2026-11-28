@@ -1,0 +1,33 @@
+# L|name   ya   R|locationA|locationB|km
+L|Warehouse
+L|City Center
+L|University
+L|Hospital
+L|Airport
+L|Railway Station
+L|Industrial Area
+L|Residential Area
+L|Market
+L|Stadium
+L|Bus Terminal
+L|Port
+R|Warehouse|City Center|5
+R|Warehouse|Industrial Area|4
+R|Warehouse|Hospital|8
+R|Warehouse|Port|7
+R|City Center|University|6
+R|City Center|Railway Station|3
+R|City Center|Hospital|4
+R|City Center|Market|2
+R|University|Airport|7
+R|University|Stadium|5
+R|Hospital|Residential Area|3
+R|Airport|Railway Station|9
+R|Airport|Stadium|6
+R|Railway Station|Residential Area|5
+R|Railway Station|Bus Terminal|4
+R|Industrial Area|Residential Area|6
+R|Industrial Area|Port|3
+R|Residential Area|Bus Terminal|2
+R|Market|Stadium|4
+R|Market|Bus Terminal|5

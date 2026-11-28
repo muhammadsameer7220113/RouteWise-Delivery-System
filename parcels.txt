@@ -1,0 +1,101 @@
+# tid|cid|source|destination|weight|priority(1 normal, 2 urgent)|Y=request bhi add
+2001|1|Warehouse|City Center|1.5|1|Y
+2002|2|Warehouse|University|2.0|1|Y
+2003|3|Warehouse|Hospital|3.5|1|Y
+2004|4|Warehouse|Airport|0.8|1|Y
+2005|5|Warehouse|Railway Station|4.2|2|Y
+2006|6|Warehouse|Industrial Area|6.0|1|Y
+2007|7|Warehouse|Residential Area|2.7|1|Y
+2008|8|Warehouse|Market|1.1|1|Y
+2009|9|Warehouse|Stadium|5.5|1|Y
+2010|10|Warehouse|Bus Terminal|3.0|2|Y
+2011|11|Warehouse|Port|1.5|1|Y
+2012|12|Warehouse|City Center|2.0|1|Y
+2013|13|Warehouse|University|3.5|1|Y
+2014|14|Warehouse|Hospital|0.8|1|Y
+2015|15|Warehouse|Airport|4.2|2|Y
+2016|16|Warehouse|Railway Station|6.0|1|Y
+2017|17|Warehouse|Industrial Area|2.7|1|Y
+2018|18|Warehouse|Residential Area|1.1|1|Y
+2019|19|Warehouse|Market|5.5|1|Y
+2020|20|Warehouse|Stadium|3.0|2|Y
+2021|1|Warehouse|Bus Terminal|1.5|1|Y
+2022|2|Warehouse|Port|2.0|1|Y
+2023|3|Warehouse|City Center|3.5|1|Y
+2024|4|Warehouse|University|0.8|1|Y
+2025|5|Warehouse|Hospital|4.2|2|Y
+2026|6|Warehouse|Airport|6.0|1|Y
+2027|7|Warehouse|Railway Station|2.7|1|Y
+2028|8|Warehouse|Industrial Area|1.1|1|Y
+2029|9|Warehouse|Residential Area|5.5|1|Y
+2030|10|Warehouse|Market|3.0|2|Y
+2031|11|Warehouse|Stadium|1.5|1|Y
+2032|12|Warehouse|Bus Terminal|2.0|1|Y
+2033|13|Warehouse|Port|3.5|1|Y
+2034|14|Warehouse|City Center|0.8|1|Y
+2035|15|Warehouse|University|4.2|2|Y
+2036|16|Warehouse|Hospital|6.0|1|Y
+2037|17|Warehouse|Airport|2.7|1|Y
+2038|18|Warehouse|Railway Station|1.1|1|Y
+2039|19|Warehouse|Industrial Area|5.5|1|Y
+2040|20|Warehouse|Residential Area|3.0|2|Y
+2041|1|Warehouse|Market|1.5|1|Y
+2042|2|Warehouse|Stadium|2.0|1|Y
+2043|3|Warehouse|Bus Terminal|3.5|1|Y
+2044|4|Warehouse|Port|0.8|1|Y
+2045|5|Warehouse|City Center|4.2|2|Y
+2046|6|Warehouse|University|6.0|1|Y
+2047|7|Warehouse|Hospital|2.7|1|Y
+2048|8|Warehouse|Airport|1.1|1|Y
+2049|9|Warehouse|Railway Station|5.5|1|Y
+2050|10|Warehouse|Industrial Area|3.0|2|Y
+2051|11|Warehouse|Residential Area|1.5|1|Y
+2052|12|Warehouse|Market|2.0|1|Y
+2053|13|Warehouse|Stadium|3.5|1|Y
+2054|14|Warehouse|Bus Terminal|0.8|1|Y
+2055|15|Warehouse|Port|4.2|2|Y
+2056|16|Warehouse|City Center|6.0|1|Y
+2057|17|Warehouse|University|2.7|1|Y
+2058|18|Warehouse|Hospital|1.1|1|Y
+2059|19|Warehouse|Airport|5.5|1|Y
+2060|20|Warehouse|Railway Station|3.0|2|Y
+2061|1|Warehouse|Industrial Area|1.5|1|Y
+2062|2|Warehouse|Residential Area|2.0|1|Y
+2063|3|Warehouse|Market|3.5|1|Y
+2064|4|Warehouse|Stadium|0.8|1|Y
+2065|5|Warehouse|Bus Terminal|4.2|2|Y
+2066|6|Warehouse|Port|6.0|1|Y
+2067|7|Warehouse|City Center|2.7|1|Y
+2068|8|Warehouse|University|1.1|1|Y
+2069|9|Warehouse|Hospital|5.5|1|Y
+2070|10|Warehouse|Airport|3.0|2|Y
+2071|11|Warehouse|Railway Station|1.5|1|Y
+2072|12|Warehouse|Industrial Area|2.0|1|Y
+2073|13|Warehouse|Residential Area|3.5|1|Y
+2074|14|Warehouse|Market|0.8|1|Y
+2075|15|Warehouse|Stadium|4.2|2|Y
+2076|16|Warehouse|Bus Terminal|6.0|1|Y
+2077|17|Warehouse|Port|2.7|1|Y
+2078|18|Warehouse|City Center|1.1|1|Y
+2079|19|Warehouse|University|5.5|1|Y
+2080|20|Warehouse|Hospital|3.0|2|Y
+2081|1|Warehouse|Airport|1.5|1|Y
+2082|2|Warehouse|Railway Station|2.0|1|Y
+2083|3|Warehouse|Industrial Area|3.5|1|Y
+2084|4|Warehouse|Residential Area|0.8|1|Y
+2085|5|Warehouse|Market|4.2|2|Y
+2086|6|Warehouse|Stadium|6.0|1|Y
+2087|7|Warehouse|Bus Terminal|2.7|1|Y
+2088|8|Warehouse|Port|1.1|1|Y
+2089|9|Warehouse|City Center|5.5|1|Y
+2090|10|Warehouse|University|3.0|2|Y
+2091|11|Warehouse|Hospital|1.5|1|N
+2092|12|Warehouse|Airport|2.0|1|N
+2093|13|Warehouse|Railway Station|3.5|1|N
+2094|14|Warehouse|Industrial Area|0.8|1|N
+2095|15|Warehouse|Residential Area|4.2|2|N
+2096|16|Warehouse|Market|6.0|1|N
+2097|17|Warehouse|Stadium|2.7|1|N
+2098|18|Warehouse|Bus Terminal|1.1|1|N
+2099|19|Warehouse|Port|5.5|1|N
+2100|20|Warehouse|City Center|3.0|2|N
